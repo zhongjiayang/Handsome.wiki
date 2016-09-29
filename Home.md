@@ -48,6 +48,6 @@
 # 功能需求
 ![](https://github.com/zhongjiayang/Handsome/blob/master/%E6%96%B0%E5%BB%BA%E4%BD%8D%E5%9B%BE%E5%9B%BE%E5%83%8F.bmp)
 # 需求优先级
-
+![](https://github.com/zhongjiayang/Handsome/blob/master/%E9%9C%80%E6%B1%82%E4%BC%98%E5%85%88%E7%BA%A7.png)
 
 
