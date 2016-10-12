@@ -1,3 +1,25 @@
+# 成员:
+* 钟嘉扬
+
+GithubID:zhongjiayang
+
+Email:3300833570@qq.com
+* 刘小强
+
+GithubID:liuxiaoqiang123
+
+Email:377173954@qq.com
+* 陈树聪
+
+GithubID:chenshucong
+
+Email:1246517039@qq.com
+* 范畅
+
+GithubID:changfan
+
+Email:2458238922@qq.com
+
 # 简介
 1.1	目的
 
@@ -66,8 +88,6 @@
 登录页面代码设计；钟嘉扬
 
 # 功能需求
-![](https://github.com/zhongjiayang/Handsome/blob/master/%E6%96%B0%E5%BB%BA%E4%BD%8D%E5%9B%BE%E5%9B%BE%E5%83%8F.bmp)
+![](http://a1.qpic.cn/psb?/V11G9nCC4LbJgf/.edrBfwYhB2R4jKaHRfwl9cXN8BcjF35LFfCoq2icRI!/b/dHcBAAAAAAAA&bo=LAIEAgAAAAADAA0!&rf=viewer_4)
 # 需求优先级
 ![](https://github.com/zhongjiayang/Handsome/blob/master/%E9%9C%80%E6%B1%82%E4%BC%98%E5%85%88%E7%BA%A7.png)
-
-
