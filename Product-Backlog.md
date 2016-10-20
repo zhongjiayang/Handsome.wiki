@@ -7,6 +7,3 @@ Users Case
 
 # 功能需求优先级：
 ![](http://a3.qpic.cn/psb?/V11G9nCC4LbJgf/955Le3OykxCMqvryDwvmFiRueEpiv*oJLnQ9mqlt2D8!/b/dAoBAAAAAAAA&bo=SwKDAQAAAAADB.k!&rf=viewer_4)
-
-# 架构图
-![](http://a1.qpic.cn/psb?/V11G9nCC4LbJgf/R6DnUPK7nS*Auf1HvsaqNaJdslVBcsJAbz4XY4bhJFY!/b/dMYAAAAAAAAA&bo=KgI8AQAAAAADBzc!&rf=viewer_4)
